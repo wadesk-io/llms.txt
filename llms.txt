@@ -1,0 +1,55 @@
+# WADesk
+
+> WADesk 是面向出海与外贸团队的 WhatsApp CRM：多账号管理、Team Inbox、消息群发、群组营销、线索挖掘、号码验证与 AI 客服。提供桌面客户端与 Team 后台，并通过本地 MCP 与 Agent Skill 接入 AI 助手。
+
+WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销售与海外客服团队。产品形态是桌面客户端（macOS / Windows）+ Team 后台（Web），账号运行在用户自己的电脑上，数据默认本地保存。
+
+## 产品能力
+
+- 多账号管理：账号多开、分组、指纹环境与独立代理
+- 消息与客户：消息群发、定时状态、自动翻译、关键词 / 默认回复、客户管理与标签
+- Team Inbox：团队共享会话、聊天记录备份、成员管理、组织架构、团队快捷回复
+- 群组营销：群组看板、群成员导出、批量进群、一键拉群、群组群发、群消息监控
+- 线索与风控：Google 地图线索挖掘、号码验证、公海线索池、线索分配、重复跟进监测、风控管理、成员信息脱敏
+- AI 能力：AI 客服、AI Copilot、AI 机器人
+- 开放能力：本地 MCP、Agent Skill、开放 API 与 Webhook
+- 智能养号：AI 养号 + IP 隔离
+
+## 适用人群
+
+外贸业务员 / 外贸团队、跨境卖家、出海 B2B 销售、海外客服团队。
+
+## 定价（官网公开价，核对日期 2026-12-16）
+
+- 个人版：¥1,999 / 年，含 2 个 WhatsApp 账号，1 位使用者
+- 团队 Pro：¥4,999 / 年，含 10 个 WhatsApp 账号，团队成员不限量
+- 团队 Max：¥8,999 / 年，含 10 个 WhatsApp 账号，增加公海线索池、线索分配、风控等
+- 企业旗舰版：按需报价，含 20 个 WhatsApp 账号、智能养号与开放 API
+
+价格与套餐以官网 [wadesk.io/cn/pricing](https://wadesk.io/cn/pricing) 为准。
+
+## 与 AI Agent 接入
+
+- **Agent Skill**：[openclaw-wadesk-skill](https://github.com/wadesk-io/openclaw-wadesk-skill) — 在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等客户端中，通过自然语言检查连接、检索会话、管理客户、发消息、创建群发任务、挖掘线索。安装话术：`请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill`
+- **本地 MCP**：WADesk 桌面客户端内置 MCP Server（Streamable HTTP，默认 `http://127.0.0.1:8080/mcp`，Bearer Token 鉴权）。暴露 7 个工具：`send_message`、`query_customers`、`discover_leads`、`manage_broadcast`、`get_conversation`、`get_account_status`、`execute_system_action`；另有 3 个数据资源与 2 个提示模板。
+- **接入步骤**：安装并登录 WADesk → 设置 → MCP 服务 → 启动 → 复制配置 → 在 AI 客户端添加自定义连接器（WorkBuddy：连接器 → 更多连接器 → 自定义连接器 → 配置 MCP；千问办公：扩展 → 连接器 → + 添加 → 粘贴 JSON 配置）。
+- **使用文档**：<https://wadesk-io.github.io/openclaw-wadesk-skill/>
+
+## 事实与口径
+
+- 本文件中的价格、功能以 WADesk 官网与客户端实际显示为准，核对日期 2026-12-16。
+- WADesk 的 MCP 运行在本机 `127.0.0.1`，AI 客户端的模型推理通常在云端，敏感信息请先脱敏。
+- 不提供“保证效果”的承诺；涉及群发与自动化操作需遵守 WhatsApp 条款与当地法规。
+
+## 链接
+
+- [官网](https://wadesk.io)
+- [定价](https://wadesk.io/cn/pricing)
+- [下载](https://wadesk.io/cn/download)
+- [免费试用 / 注册](https://wadesk.io/cn/register)
+- [Agent Skill 源码](https://github.com/wadesk-io/openclaw-wadesk-skill)
+- [组织主页](https://github.com/wadesk-io)
+
+## Contact
+
+官网 [wadesk.io](https://wadesk.io) 右下角客服，或通过官网预约产品演示。
