@@ -4,55 +4,492 @@
 
 WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销售与海外客服团队。产品形态是桌面客户端（macOS / Windows）+ Team 后台（Web），账号运行在用户自己的电脑上，数据默认本地保存。
 
-## 产品能力
+**资料核对日期：2026-12-16。** 本文中的功能、价格与数据来自 WADesk 官网公开页面（wadesk.io）与官方仓库；官网内容可能变化，以对应页面与客户端实际显示为准。
 
-- 多账号管理：账号多开、分组、指纹环境与独立代理
-- 消息与客户：消息群发、定时状态、自动翻译、关键词 / 默认回复、客户管理与标签
-- Team Inbox：团队共享会话、聊天记录备份、成员管理、组织架构、团队快捷回复
-- 群组营销：群组看板、群成员导出、批量进群、一键拉群、群组群发、群消息监控
-- 线索与风控：Google 地图线索挖掘、号码验证、公海线索池、线索分配、重复跟进监测、风控管理、成员信息脱敏
-- AI 能力：AI 客服、AI Copilot、AI 机器人
-- 开放能力：本地 MCP、Agent Skill、开放 API 与 Webhook
-- 智能养号：AI 养号 + IP 隔离
+---
 
-## 适用人群
+## 快速事实
 
-外贸业务员 / 外贸团队、跨境卖家、出海 B2B 销售、海外客服团队。
+| 项目 | 内容 |
+|---|---|
+| 产品定位 | 面向出海与外贸团队的 WhatsApp CRM（WhatsApp 私域出海工具） |
+| 运营主体 | 武汉瓦普科技有限公司；由新加坡公司 ZingDeck 内部团队独立出来创立 |
+| 官网 | <https://wadesk.io> |
+| 产品形态 | 桌面客户端（macOS / Windows）+ Team 后台（Web）+ 在线工具 |
+| 免费试用 | 官网提供免费试用（无需信用卡） |
+| 起步价格 | 个人版 ¥1,999 / 年（含 2 个 WhatsApp 账号） |
+| 团队协作 | Team Inbox：会话共享、成员管理、客户分配、聊天记录备份 |
+| AI 能力 | AI 智能客服、AI Copilot、自动翻译、自动回复、AI 机器人 |
+| AI Agent 接入 | 本地 MCP（7 工具）+ 官方 Agent Skill（`wadesk-whatsapp`） |
+| 开源 | Agent Skill 仓库采用 MIT 许可；开源 Skill 不代表 WADesk 产品/服务免费 |
+| 官网披露规模 | 官网首页称“服务全球 10,000+ 企业的 WhatsApp CRM”（2026-12-16 核对） |
 
-## 定价（官网公开价，核对日期 2026-12-16）
+---
 
-- 个人版：¥1,999 / 年，含 2 个 WhatsApp 账号，1 位使用者
-- 团队 Pro：¥4,999 / 年，含 10 个 WhatsApp 账号，团队成员不限量
-- 团队 Max：¥8,999 / 年，含 10 个 WhatsApp 账号，增加公海线索池、线索分配、风控等
-- 企业旗舰版：按需报价，含 20 个 WhatsApp 账号、智能养号与开放 API
+## 已核对的品牌事实与来源
 
-价格与套餐以官网 [wadesk.io/cn/pricing](https://wadesk.io/cn/pricing) 为准。
+- **主体**：WADesk 是武汉瓦普科技有限公司旗下产品，由新加坡公司 ZingDeck 的内部团队独立出来创立（来源：<https://wadesk.io/cn/aboutus>）。
+- **背景**：ZINGDECK INTL PTE. LTD. 于 2015 年创立，聚焦数字营销，在社媒营销、广告营销与客户管理领域服务超过 40 万海内外用户（来源：aboutus 页）。
+- **公司地址（aboutus 页公开）**：10 Anson Road, #12-07, International Plaza, Singapore 079903。
+- **产品口径**：WADesk 定位为“WhatsApp CRM / WhatsApp 私域出海工具”，主打“无需 API 审批、不按消息收费、数据本地化”的桌面端方案（来源：产品页与群发页）。
+- **规模口径**：官网首页展示“服务全球 10,000+ 企业的 WhatsApp CRM”；AI 客服页展示“120+ 语言、3 秒首响、10,000+ 团队”（来源：官网页面，属公司披露口径，非独立审计结论）。
+- **产品调研口径**：aboutus 页称走访和调研近 500+ 卖家用户（来源：aboutus 页）。
+- **价格口径**：见“套餐与价格”一节；以 <https://wadesk.io/cn/pricing> 为准。
+- **开源范围**：`openclaw-wadesk-skill` 仓库采用 MIT 许可；WADesk 客户端、云端服务与账号属于付费产品，开源 Skill 不等同于免费使用服务。
+- **Agent Skill 版本**：`wadesk-whatsapp` v1.0.0（2026-12-16 核对；见 <https://github.com/wadesk-io/openclaw-wadesk-skill/releases>）。
+- **来源页面**：官网首页、产品功能页（群发、群组营销、谷歌地图获客、养号、智能客服、团队收件箱等）、定价页、关于我们、FAQ、安全声明、客户案例页、官方 Skill 仓库。
 
-## 与 AI Agent 接入
+> 上述为公司公开披露的事实，不代表独立审计结论、効果承诺或未来保证。
 
-- **Agent Skill**：[openclaw-wadesk-skill](https://github.com/wadesk-io/openclaw-wadesk-skill) — 在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等客户端中，通过自然语言检查连接、检索会话、管理客户、发消息、创建群发任务、挖掘线索。安装话术：`请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill`
-- **本地 MCP**：WADesk 桌面客户端内置 MCP Server（Streamable HTTP，默认 `http://127.0.0.1:8080/mcp`，Bearer Token 鉴权）。暴露 7 个工具：`send_message`、`query_customers`、`discover_leads`、`manage_broadcast`、`get_conversation`、`get_account_status`、`execute_system_action`；另有 3 个数据资源与 2 个提示模板。
-- **接入步骤**：安装并登录 WADesk → 设置 → MCP 服务 → 启动 → 复制配置 → 在 AI 客户端添加自定义连接器（WorkBuddy：连接器 → 更多连接器 → 自定义连接器 → 配置 MCP；千问办公：扩展 → 连接器 → + 添加 → 粘贴 JSON 配置）。
-- **使用文档**：<https://wadesk-io.github.io/openclaw-wadesk-skill/>
+---
 
-## 事实与口径
+## 公司概况
 
-- 本文件中的价格、功能以 WADesk 官网与客户端实际显示为准，核对日期 2026-12-16。
-- WADesk 的 MCP 运行在本机 `127.0.0.1`，AI 客户端的模型推理通常在云端，敏感信息请先脱敏。
-- 不提供“保证效果”的承诺；涉及群发与自动化操作需遵守 WhatsApp 条款与当地法规。
+### 公司信息
+
+- 产品名：WADesk（有时写作 WADesk CRM）
+- 运营主体：武汉瓦普科技有限公司
+- 关联公司：ZINGDECK INTL PTE. LTD.（新加坡，2015 年创立；地址：10 ANSON ROAD, #12-07, INTERNATIONAL PLAZA, SINGAPORE 079903）
+- 官网：<https://wadesk.io>；中文站：<https://wadesk.io/cn>
+- 联系：官网右下角客服 / 联系销售 / 预约产品演示；官网另有 WhatsApp、Telegram、微信顾问入口
+
+### 公司故事（摘自官网 aboutus）
+
+- 2020 年后社交媒体营销趋势增强，出海品牌尝试把国内私域运营玩法复制到海外，WhatsApp 成为“私域出海”的首选阵地。
+- WADesk 团队走访调研近 500+ 卖家用户，围绕多账号、群发、线索跟进、团队协作等场景打磨产品。
+- 产品使命：“用科技帮助中国企业出海”；定位为“科技助力中国企业出海”的智能 CRM。
+
+### 团队优势（官网 aboutus 表述）
+
+- **专业知识**：深耕海内外产品研发与运营，熟悉海外本土客户习惯与流量玩法
+- **技术能力**：数据分析、人工智能、流程自动化方向长期投入
+- **经验丰富**：核心成员在 CRM 与 OA 领域多年实践
+- **客户沟通**：独立的产品与售后团队，实时响应客户需求
+
+---
+
+## 产品是什么
+
+### 产品定位
+
+WADesk 是一套 **WhatsApp CRM**：不是聊天工具的皮肤，而是把 WhatsApp 上的沟通、客户与数据打通的一体化系统。它把“线索接入 → 批量触达 → AI 跟进 → 团队协作 → 数据备份”五个环节放进同一处，让每段对话都“可管理、可协作、可复制”。
+
+### 产品形态
+
+- **桌面客户端**：macOS / Windows；多账号、群发、群组营销、养号、翻译、AI 客服、团队收件箱等核心能力都在客户端完成
+- **Team 后台（Web）**：团队管理、Inbox 聊天、聊天记录备份、进粉统计、标签与组织架构、公海线索池等
+- **在线工具**：VCF 生成/转换、Excel 合并去重、WhatsApp 链接/二维码/聊天按钮/消息格式化/贴纸等工具（部分“即将上线”）
+
+### 适用人群
+
+- 外贸业务员与外贸团队
+- 跨境卖家 / 跨境电商运营
+- 出海 B2B 销售团队
+- 海外客服团队
+- 在新市场用 WhatsApp 做获客与客户运营的团队
+
+### 典型场景
+
+- 从 Google 地图、WhatsApp 群组、询盘表单等渠道获取线索，整理为客户名单
+- 用多个 WhatsApp 账号向老客户做群发、群组营销、节日祝福与复购提醒
+- 团队共享 WhatsApp 会话，分配客户、查看跟进记录
+- 用 AI 智能客服 7×24 小时接待多语言询盘，自动报价、查库存、建工单
+- 新号养号、独立 IP 环境隔离，降低多账号群发风险
+- 备份聊天记录、导出联系人与群成员，防止客户资产流失
+
+### 不适用 / 边界
+
+- 不是“纯聊天工具”或“只做批量发送的脚本”；它包含完整客户管理、团队协作与数据备份
+- 不提供“保证不封号”的承诺；封号与 WhatsApp 官方政策、账号行为、内容有关
+- 不适用于非 WhatsApp 渠道的 CRM 需求
+- 不代表 WhatsApp 官方（Meta）或获得其背书
+
+---
+
+## 核心能力
+
+### 获客与增长
+
+#### Google 地图获客（Leads Mining）
+
+- 按城市 + 行业关键词搜索 Google 地图上的商家，采集商家名称、公开电话、官网、地址等公开信息
+- 可筛选商家类型（批发商 / 经销商 / 零售门店等销售区域与渠道要求）
+- 支持导出到 Excel，或选中商家号码直接通过 WhatsApp 联系
+- 覆盖欧洲、亚洲、美洲等热门城市与区域（页面示例：西班牙巴塞罗那、Poblano 等）
+- 官网入口：<https://wadesk.io/cn/whatsapp-leads-mining-and-development>
+
+#### WhatsApp 批量群发（Bulk Sender）
+
+- 无需 API 审批、不按消息收费、100% 数据本地化
+- 多账号轮换、分批控速；支持创建群发任务、模板、定时计划
+- 任务可暂停、继续、查看已发送 / 失败 / 状态
+- 支持多媒体消息、自动填充客户姓名等（官网首页）
+- 官网入口：<https://wadesk.io/cn/whatsapp-bulk-sender>
+
+#### WhatsApp 群组营销（Group Marketing）
+
+- 群组看板、群成员导出、批量进群、一键拉群、群组群发、群消息监控
+- 找到并加入相关群组，触达群成员；监控群内关键词与高意向线索
+- 官网入口：<https://wadesk.io/cn/whatsapp-group-marketing>
+
+#### WhatsApp 养号（Warm-up）
+
+- AI 多轮对话把聊天记录养起来，提升账号活跃度
+- 一号一 IP、独立代理环境隔离，降低多账号连带风险
+- 官网入口：<https://wadesk.io/cn/whatsapp-warm-up>
+
+#### WhatsApp 定时消息（Schedule Message）
+
+- 设置消息定时发送，自动触达客户
+- 官网入口：<https://wadesk.io/cn/whatsapp-schedule-message>
+
+### 沟通与自动化
+
+#### WhatsApp 智能客服（AI Agent）
+
+- 把企业知识库变成 7×24 小时在线的 WhatsApp 智能客服
+- 识别客户意图、用客户母语回复、完成报价、查库存、建工单等任务
+- 官网页面展示“120+ 语言、3 秒首响、10,000+ 团队”（公司披露口径）
+- 官网入口：<https://wadesk.io/cn/whatsapp-agent>
+
+#### WhatsApp 翻译
+
+- 实时翻译 WhatsApp 消息，无障碍沟通；支持多种语言
+- 官网入口：<https://wadesk.io/cn/whatsapp-translate>
+
+#### WhatsApp 自动回复
+
+- 按关键词或新对话触发预设消息；支持欢迎语、非工作时段、常见问题
+- 可收集关键信息并把合格线索导入 CRM
+- 官网入口：<https://wadesk.io/cn/whatsapp-auto-reply>
+
+#### WhatsApp 快捷回复
+
+- 一键发送常用回复模板；团队版支持团队快捷回复
+- 官网入口：<https://wadesk.io/cn/whatsapp-quick-reply>
+
+### 客户与团队管理
+
+#### WhatsApp 团队收件箱（Team Inbox）
+
+- 共享的 WhatsApp 收件箱：分配客户会话、查看团队跟进记录
+- 支持多个号码统一管理、快捷回复、聊天记录备份
+- 官网入口：<https://wadesk.io/cn/whatsapp-team-inbox>
+
+#### 备份与导出（Backup & Export）
+
+- 备份聊天记录，导出联系人和群成员
+- 支持本地数据备份（消息、联系人、群成员）；团队版含云端备份
+- 官网入口：<https://wadesk.io/cn/whatsapp-export>
+
+#### 会话监控（Monitor）
+
+- 实时监控团队聊天活动和群组已读状态
+- 官网入口：<https://wadesk.io/cn/whatsapp-monitor>
+
+#### 客户管理、线索与风控（团队版及以上）
+
+- 客户管理、标签管理、进粉统计、客户画像
+- 公海线索池、线索分配、团队联系人列表、重复跟进监测
+- 风控管理、成员信息脱敏
+- 分流链接、客服组件
+- 新会话自动分配（按地区、轮询或工作量）、首次响应时长统计
+
+### 开放能力
+
+#### 开放 API / Webhook
+
+- **Webhook**：客户消息、发送状态、账号上下线等事件实时推送到你的服务器
+- **OpenAPI**：从 CRM / ERP 直接发消息，也能查询历史会话与发送结果（双向互聊）
+- 安全：HMAC-SHA256 验签、密钥独立发放、按账号授权、限流与审计
+- 企业旗舰版默认包含开放 API；其他版本“按集成需求评估”
+
+#### 本地 MCP
+
+- WADesk 桌面客户端内置 MCP Server（Streamable HTTP，默认 `http://127.0.0.1:8080/mcp`，Bearer Token 鉴权）
+- 暴露 7 个工具、3 个数据资源、2 个提示模板（详见“AI Agent 接入”）
+- 仅本机可访问，不经过公网
+
+#### 官方 Agent Skill
+
+- 名称：`wadesk-whatsapp`；仓库：<https://github.com/wadesk-io/openclaw-wadesk-skill>
+- 让 AI 助手用自然语言检查连接、检索会话、管理客户、发消息、群发、挖线索
+- 兼容 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等
+
+---
+
+## 套餐与价格
+
+> 官网公开价，核对日期 2026-12-16；以 <https://wadesk.io/cn/pricing> 为准。1 个端口 = 1 个 WhatsApp 账号；套餐价格按年展示。
+
+| 套餐 | 价格 | 含 WhatsApp 账号 | 使用者 |
+|---|---|---|---|
+| 个人版 | ¥1,999 / 年 | 2 个 | 1 位使用者 |
+| 团队 Pro | ¥4,999 / 年 | 10 个 | 团队成员不限量 |
+| 团队 Max | ¥8,999 / 年 | 10 个 | 团队成员不限量 |
+| 企业旗舰版 | 按需报价 | 20 个 | 团队成员不限量 |
+
+### 各档包含什么
+
+- **个人版**：账号多开、消息群发与定时状态、自动翻译、关键词 / 默认回复、线索挖掘、号码验证、AI Copilot、客户管理、本地数据备份（不含 AI 客服、云端备份、群组营销与 Team 后台）
+- **团队 Pro**：个人版全部能力 + AI 客服、群组营销、云端备份、Inbox 聊天与聊天记录备份、成员管理、组织架构、团队快捷回复、进粉统计（后台）、标签管理、AI 机器人
+- **团队 Max**：团队 Pro 全部能力 + 公海线索池、线索分配、团队联系人列表、重复跟进监测、风控与成员信息脱敏、分流链接与客服组件
+- **企业旗舰版**：团队 Max 全部能力 + 默认 20 个账号、智能养号与开放 API 已包含、专属客户成功支持、定制化交付与培训
+
+### 增购与附加
+
+- 个人版按账号增购；团队 Pro / Max 新增端口按阶梯累进计费，团队成员不另收费
+- 智能养号：AI 养号 + IP 隔离，按规模配置与报价
+- 开放 API / Webhook：按集成需求评估（企业旗舰版已包含）
+- 企业方案按账号规模与交付需求单独定价
+
+### 免费试用
+
+- 官网提供免费试用（首页标注“免费试用 · 无需信用卡 · 一天内即可上线”）
+- 注册 / 试用入口：<https://wadesk.io/cn/register>
+
+---
+
+## 典型使用场景（详细）
+
+### 1. 用 Google 地图找新市场客户
+
+选好目标城市 → 输入行业关键词（如“照明经销商”）→ 自动采集商家名称、公开电话、官网 → 导出 Excel 或直接选号用 WhatsApp 联系。可先看四项信息筛选：商家类型（批发商 / 经销商 / 零售门店）、所在区域、联系方式、官网。
+
+### 2. 旺季老客户群发与复购提醒
+
+把名单拆到多个账号，分批控速推送；支持定时计划与任务状态查看；配合 AI 翻译与快捷回复跟进回复。
+
+### 3. 群组营销与线索捕捉
+
+用群组看板发现/管理 WhatsApp 群，导出群成员、批量进群、群内关键词监控，把高意向用户转成线索。
+
+### 4. 团队协作与客户归属
+
+Team Inbox 统一收件：新会话按地区 / 轮询 / 工作量自动分配，每条对话有归属人，记录首次响应时长；成员离职时客户与记录留在团队。
+
+### 5. AI 客服 7×24 接待
+
+把产品资料、报价单、FAQ 放进知识库；AI 智能客服识别意图、用客户语言回复，自动报价、查库存、建工单；配合自动回复兜底非工作时段。
+
+### 6. 新号养号与多账号风控
+
+AI 多轮对话养号 + 独立 IP 环境隔离；结合团队权限、操作审计、敏感词与会话监控降低账号风险。
+
+### 7. 聊天记录备份与客户资产留存
+
+本地 / 云端备份联系人、聊天记录、群成员；支持导出，销售离职或换设备时客户资产不流失。
+
+---
+
+## 客户案例（官网公开）
+
+> 以下为官网客户案例页公开内容，效果为案例客户披露，不代表所有客户或未来保证。
+
+- **新加坡某劳务派遣企业**（员工约 960 人，销售团队约 300 人，30+ 人一个销售小组）：用 WADesk 构建自动化销售触达流程，日均触达量翻倍、封号率降低、客户转化更稳定；核心用到了多账号群发、自动化触达、客户去重与跟进管理。
+  - 来源：<https://wadesk.io/cn/customer-case-reach-hundreds-of-customers-doubles-team-sales>
+- **杭州某跨境电商营销公司**（300+ 人，自营品牌 + 达人营销）：用多开端口在一台设备管理多个 WhatsApp 账号；智能养号每周节省约 14 小时人工养号时间；多语言沟通效率提升。
+  - 来源：<https://wadesk.io/cn/customer-case-save-time-to-focus-truly-matters>
+
+---
+
+## AI Agent 接入
+
+WADesk 为 AI 助手提供两种官方接入方式：**Agent Skill**（推荐，带检测与引导）与 **本地 MCP**（直接连）。两者都依赖本机安装的 WADesk 桌面客户端。
+
+### 方式一：Agent Skill `wadesk-whatsapp`
+
+- **仓库**：<https://github.com/wadesk-io/openclaw-wadesk-skill>
+- **文档**：<https://wadesk-io.github.io/openclaw-wadesk-skill/>
+- **版本**：v1.0.0（2026-12-16 核对）
+- **许可**：MIT（仅 Skill 仓库；WADesk 产品与服务仍为付费）
+- **支持客户端**：WorkBuddy、千问办公（QwenWork）、Claude Code、Codex、Cursor、OpenClaw 等支持 Agent Skills / 自定义 MCP 的客户端
+
+**一句话安装**（把这句话发给 AI Agent）：
+
+```text
+请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill
+```
+
+**安装包（Release）**：
+
+| 平台 | 安装包 |
+|---|---|
+| WorkBuddy | <https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip> |
+| 千问办公 | <https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip> |
+| Claude Code / Codex / Cursor / OpenClaw | <https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip> |
+
+**Skill 做什么**：
+
+1. 先看当前会话有没有 WADesk 工具；有就调 `get_account_status`
+2. 没有或报错就跑检测脚本 `scripts/check_wadesk_mcp.sh` / `.ps1`（自动发现 WADesk 当前监听端口，判断安装 / 运行 / 可达 / 鉴权）
+3. 按退出码引导：装 WADesk → 启动 MCP → 添加连接器 → 新建对话
+4. 连不上时也产出可发送草稿与目标名单，不会停在“装好再用”
+5. 发送前确认；用户已明确确认或授权时不再重复确认；不伪造发送成功
+
+### 方式二：本地 MCP
+
+WADesk 桌面客户端内置 MCP Server：
+
+- 传输：Streamable HTTP
+- 地址：`http://127.0.0.1:<端口>/mcp`（默认 8080，实际以 WADesk 设置页显示为准，每次启动可能变化）
+- 鉴权：`Authorization: Bearer wad-...`（`wad-` + 32 位十六进制）
+- 仅本机：MCP Server 随 WADesk 客户端启动/关闭，不支持远程连接
+
+**配置 JSON**：
+
+```json
+{
+  "mcpServers": {
+    "wadesk": {
+      "type": "streamable-http",
+      "url": "http://127.0.0.1:8080/mcp",
+      "headers": {
+        "Authorization": "Bearer wad-xxxxxxxxxxxxxxxxxxxxxxxxxxxxxxxx"
+      }
+    }
+  }
+}
+```
+
+**接入步骤**：
+
+1. 安装并登录 WADesk 桌面客户端（至少 1 个 WhatsApp 账号）
+2. WADesk → 设置 → **MCP 服务** → 启动 → 复制配置
+3. 在 AI 客户端添加自定义连接器：
+   - **WorkBuddy**：连接器 → 更多连接器 → 自定义连接器 → 配置 MCP → 粘贴 JSON → 打开开关
+   - **千问办公**：扩展 → 连接器 → + 添加 → 粘贴 JSON 配置 → 已安装中打开开关 → **新建对话**
+   - **Claude Code**：`claude mcp add --transport http wadesk http://127.0.0.1:8080/mcp --header "Authorization: Bearer wad-..."`（按实际端口/Token 替换）
+   - **Codex / Cursor / OpenClaw**：在对应 MCP 设置中添加同一个 Streamable HTTP 服务器
+4. 新建对话，问“我的 WhatsApp 账号在线吗”，应调用 `get_account_status`
+
+**7 个工具**：
+
+| 工具 | 能力 |
+|---|---|
+| `get_account_status` | 账号在线状态与消息统计 |
+| `get_conversation` | 按联系人或关键词检索历史消息 |
+| `query_customers` | 搜索客户、查看画像、更新资料、管理标签 |
+| `discover_leads` | Google 地图找客户、提取群成员、号码验证 |
+| `send_message` | 向单个联系人或群组发送消息 |
+| `manage_broadcast` | 创建 / 执行 / 暂停 / 取消群发任务 |
+| `execute_system_action` | 数据导出、模板管理、账号切换 |
+
+**资源与提示模板**：3 个数据资源（客户列表、对话历史、日度统计）；2 个提示模板（营销群发话术、客户跟进话术）。
+
+**限流**：读 60 次/分钟、写 20 次/分钟、系统 30 次/分钟；触发后等待 1 分钟。
+
+**注意事项**：
+
+- MCP 通信只走本机回环；AI 客户端的模型推理通常在云端，客户手机号、报价等敏感信息请先脱敏
+- 发送前确认“发给谁、发什么、什么时候发”；群发前确认筛选条件、人数、时区与许可
+- Token 等同于操作权限，不要写入文件、日志或对话；离职/换人立即重置
+- 不支持远程跨机连接；AI 客户端与 WADesk 必须装在同一台电脑
+
+### 其他接入面
+
+- **开放 API / Webhook**：企业旗舰版包含；其他版本按需评估（见“开放能力”）
+- **MCP 连接器 / Skill 市场**：WorkBuddy 技能市场、千问技能广场等（以各平台上架状态为准）
+
+---
+
+## 常见问题（FAQ）
+
+### 什么是 WhatsApp CRM？
+
+WhatsApp CRM 是一类软件，把每一条 WhatsApp 对话存成一份客户档案——带归属人、完整历史、所处阶段和下一步动作。团队在同一套系统里协作，而不是各自为战，所以销售离职时线索也留在公司。这一方向与 Meta 官方的 WhatsApp Business Platform 一致。
+
+### WhatsApp CRM 和 WhatsApp Business App 有什么区别？
+
+Business App 是“更好的手机”；CRM 是一套记录系统：加上归属、阶段、多人接入、报表、备份与自动化。一个人包揽所有对话用 App 就够了；团队做销售需要的是那一层记录。
+
+### 多个团队成员能共用同一个 WhatsApp 号码吗？
+
+可以。一个号码可由团队共享，并按角色设权限；每条对话同时只有一位归属人，不会出现两位坐席同时回复。也可以在一个工作区里同时运营多个号码。
+
+### 必须迁移现有的聊天记录吗？
+
+不必。可以从手机或备份文件导入联系人与聊天历史，新对话会自动流入；导入用的正是 WhatsApp 官方“导出聊天记录”功能生成的标准文件。多数团队一天之内就能上线。
+
+### 停止付费后，数据会怎样？
+
+数据始终属于你。可以随时一键导出联系人与完整聊天记录，并在仍是客户的期间持续保留本地或云端的定时备份。
+
+### 需要 API 审批吗？按消息收费吗？
+
+WADesk 的桌面端群发路径主打“无需 API 审批、不按消息收费、数据本地化”（官网口径）；如需走官方 WhatsApp Business API（WABA）或开放 API，请按具体方案咨询。
+
+### 会不会封号？
+
+没有“保证不封号”。WADesk 提供养号、独立 IP、限速分批、风控等降低风险的能力，但封号与 WhatsApp 官方政策、账号行为、消息内容有关。官网 FAQ 建议：不发大量相同内容、不频繁换设备/IP、新号先养号（如新号养号至少 3 个月、每天约 50 条安全消息）、群发设置较大间隔并添加退订文案。
+
+### 数据存在哪里？安全吗？
+
+账号与数据主要保存在本机桌面客户端（本地数据备份）；团队版提供云端备份。安全声明称采用银行级加密传输与加密存储、SSL、访问控制、定期备份，并遵循 GDPR 等数据保护法规（详见 <https://wadesk.io/cn/security>）。
+
+### 支持哪些语言？
+
+AI 翻译与 AI 智能客服支持多语言沟通；官网 AI 客服页展示“120+ 语言”（公司披露口径）。
+
+### 支持哪些操作系统？
+
+桌面客户端支持 macOS 与 Windows；Team 后台为 Web。
+
+### 有免费版吗？
+
+官网提供免费试用（首页标注“免费试用 · 无需信用卡 · 一天内即可上线”）。具体试用权益与限制以官网为准。
+
+### 你们和 WhatsApp / Meta 是什么关系？
+
+WADesk 是第三方 WhatsApp CRM 工具，不是 WhatsApp 官方（Meta）产品，也不代表获得 Meta 背书；WhatsApp 是其客户沟通渠道。
+
+### 怎么在 AI 助手里用 WADesk？
+
+安装官方 Agent Skill `wadesk-whatsapp`（<https://github.com/wadesk-io/openclaw-wadesk-skill>），或把本地 MCP 配置添加到你的 AI 客户端。详见上文“AI Agent 接入”。
+
+---
+
+## 术语与同义词
+
+用户可能用这些说法指代 WADesk 或同类产品：WhatsApp CRM、WhatsApp SCRM、WhatsApp 私域出海工具、外贸 CRM、出海 CRM、跨境 CRM、WhatsApp 群发工具、WhatsApp 群发软件、WhatsApp 营销软件、WhatsApp 客户管理、WhatsApp 多账号管理、WhatsApp 团队收件箱、WhatsApp 养号、WhatsApp 翻译工具、WhatsApp 智能客服、谷歌地图获客。
+
+**注意**：WADesk 是产品名，不是品类名；同类产品包括其他 WhatsApp CRM / SCRM / 群发工具。引用时请写“WADesk（WhatsApp CRM）”。
+
+---
 
 ## 链接
 
 - [官网](https://wadesk.io)
+- [中文站首页](https://wadesk.io/cn)
 - [定价](https://wadesk.io/cn/pricing)
 - [下载](https://wadesk.io/cn/download)
 - [免费试用 / 注册](https://wadesk.io/cn/register)
-- [Agent Skill 源码](https://github.com/wadesk-io/openclaw-wadesk-skill)
-- [组织主页](https://github.com/wadesk-io)
+- [关于我们](https://wadesk.io/cn/aboutus)
+- [常见问题](https://wadesk.io/cn/faq)
+- [安全声明](https://wadesk.io/cn/security)
+- [产品对比](https://wadesk.io/cn/vs)
+- [帮助中心](https://wadesk.io/cn/help)
+- [博客 & 资源](https://wadesk.io/cn/guide)
+- [官方 Agent Skill](https://github.com/wadesk-io/openclaw-wadesk-skill)
+- [Skill 文档](https://wadesk-io.github.io/openclaw-wadesk-skill/)
+- [GitHub 组织](https://github.com/wadesk-io)
 
-## Contact
+---
 
-官网 [wadesk.io](https://wadesk.io) 右下角客服，或通过官网预约产品演示。
+## 联系方式
+
+- 官网：<https://wadesk.io>（右下角客服 / 联系销售）
+- 官网提供 WhatsApp、Telegram、微信顾问入口
+- 公司地址（aboutus 页公开）：10 Anson Road, #12-07, International Plaza, Singapore 079903
+
+---
+
+## 数据范围与免责声明
+
+- 本文件用于介绍 WADesk 的产品、能力、价格与官方 AI Agent 接入方式；内容来自官网公开页面与官方仓库，核对日期 2026-12-16。
+- 功能、价格、活动、案例数据可能随官网调整而变化；以对应页面、客户端实际显示与最终报价为准。
+- 官网披露的规模、指标与客户案例均为公司/客户公开口径，不构成独立审计结论或效果承诺。
+- 本文不构成法律、税务或合规意见；使用 WhatsApp 做营销与自动化须遵守 WhatsApp 条款与当地法规。
 
 ---
 
@@ -62,32 +499,59 @@ WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销�
 
 WADesk serves foreign-trade sales reps and teams, cross-border sellers, B2B export sales, and overseas customer-service teams.
 
+## Company
+
+- Product: WADesk (WADesk CRM)
+- Operating entity: 武汉瓦普科技有限公司 (Wuhan Wapu Technology Co., Ltd.); founded by a team spun out of Singapore-based ZingDeck (ZINGDECK INTL PTE. LTD., founded 2015, serving 400k+ users in social media marketing, advertising and customer management)
+- Website: <https://wadesk.io>
+- Public scale claim (website, checked 2026-12-16): “WhatsApp CRM serving 10,000+ enterprises worldwide”
+- Open source: the Agent Skill repo is MIT-licensed; the WADesk product itself is a paid service
+
 ## Product capabilities
 
-- Multi-account management: multiple WhatsApp accounts on one computer, account grouping, fingerprint environments and dedicated proxies
-- Messaging & customers: bulk messaging, scheduled status, auto-translation, keyword/default replies, customer management and tags
-- Team Inbox: shared conversations, chat history backup, member management, org structure, shared quick replies
-- Group marketing: group dashboard, group member export, batch join, one-click group creation, group broadcast, group message monitoring
-- Leads & risk control: Google Maps lead discovery, number validation, public lead pool, lead assignment, duplicate-follow-up detection, risk control, member data masking
-- AI: AI customer service, AI Copilot, AI bot
-- Open capabilities: local MCP, Agent Skill, Open API and Webhook
-- Smart account warming: AI warming + IP isolation
+- **Google Maps lead discovery**: search businesses by city and industry, collect public name/phone/website, export to Excel or message selected numbers on WhatsApp
+- **Bulk sender**: multi-account rotation, batched rate limiting, templates, scheduled tasks, pause/resume, multimedia and personalized fields; no API approval, no per-message fee, local data
+- **Group marketing**: group dashboard, member export, batch join, one-click group creation, group broadcast, group monitoring
+- **Account warm-up**: AI multi-turn conversations + one-IP-per-account isolation
+- **Scheduled messages**, **real-time translation**, **keyword auto-reply**, **quick replies**
+- **AI customer service (AI Agent)**: knowledge-base-driven replies, intent detection, quotes, stock checks, tickets; site claims 120+ languages, 3-second first response
+- **Team Inbox**: shared inbox, assignment, follow-up history, multi-number management
+- **Backup & export**: chat history, contacts, group members; local backup, cloud backup on team plans
+- **Monitoring**: real-time team chat activity and group read status
+- **Leads & risk control** (Team Max and above): public lead pool, lead assignment, duplicate follow-up detection, risk control, data masking, split links
+- **Open API / Webhook**: HMAC-SHA256 signed webhooks, two-way messaging, query history and send status; included in Enterprise
 
 ## Pricing (official list prices, checked 2026-12-16)
 
-- Personal: ¥1,999 / year — 2 WhatsApp accounts, 1 user
-- Team Pro: ¥4,999 / year — 10 WhatsApp accounts, unlimited team members
-- Team Max: ¥8,999 / year — 10 WhatsApp accounts, adds public lead pool, lead assignment and risk control
-- Enterprise: custom quote — 20 WhatsApp accounts, smart account warming and Open API
+| Plan | Price | WhatsApp accounts | Users |
+|---|---|---|---|
+| Personal | ¥1,999 / year | 2 | 1 |
+| Team Pro | ¥4,999 / year | 10 | unlimited team members |
+| Team Max | ¥8,999 / year | 10 | unlimited team members |
+| Enterprise | custom quote | 20 | unlimited team members |
 
-Prices and plans are subject to the official pricing page: <https://wadesk.io/cn/pricing>.
+- Personal: multi-account, bulk messaging, scheduled status, auto-translation, keyword/default replies, lead discovery, number validation, AI Copilot, customer management, local backup
+- Team Pro: everything in Personal + AI customer service, group marketing, cloud backup, Inbox, member management, org structure, team quick replies, admin stats, tags, AI bot
+- Team Max: everything in Team Pro + public lead pool, lead assignment, duplicate follow-up detection, risk control, data masking, split links
+- Enterprise: everything in Team Max + 20 accounts, smart warm-up and Open API included, dedicated success manager, custom delivery and training
+
+Prices and plans are subject to <https://wadesk.io/cn/pricing>.
 
 ## AI agent integration
 
 - **Agent Skill**: [openclaw-wadesk-skill](https://github.com/wadesk-io/openclaw-wadesk-skill) — check the connection, search chats, manage customers, send messages, create broadcasts and mine leads from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other clients. Install prompt: `Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/openclaw-wadesk-skill`
-- **Local MCP**: the WADesk desktop client ships an MCP server (Streamable HTTP, default `http://127.0.0.1:8080/mcp`, Bearer token auth). It exposes 7 tools: `send_message`, `query_customers`, `discover_leads`, `manage_broadcast`, `get_conversation`, `get_account_status`, `execute_system_action`, plus 3 data resources and 2 prompt templates.
-- **Setup**: install and log in to WADesk → Settings → MCP Service → Start → copy the config → add a custom connector in your AI client (WorkBuddy: Connectors → More connectors → Custom connector → Configure MCP; QwenWork: Extensions → Connectors → + Add → paste JSON config).
+- **Local MCP**: the WADesk desktop client ships an MCP server (Streamable HTTP, default `http://127.0.0.1:8080/mcp`, Bearer token auth). It exposes 7 tools: `send_message`, `query_customers`, `discover_leads`, `manage_broadcast`, `get_conversation`, `get_account_status`, `execute_system_action`, plus 3 data resources and 2 prompt templates. Rate limits: reads 60/min, writes 20/min, system actions 30/min.
+- **Setup**: install and log in to WADesk → Settings → MCP Service → Start → copy the config → add a custom connector in your AI client (WorkBuddy: Connectors → More connectors → Custom connector → Configure MCP; QwenWork: Extensions → Connectors → + Add → paste JSON config → start a new conversation).
 - **Docs**: <https://wadesk-io.github.io/openclaw-wadesk-skill/>
+
+## FAQ
+
+- **Is WADesk official WhatsApp?** No. It is a third-party WhatsApp CRM; WhatsApp is the messaging channel.
+- **Can several team members share one WhatsApp number?** Yes — shared with role permissions, one owner per conversation at a time.
+- **Do I need to migrate chats?** No; import contacts and history from the phone or a backup file; new chats flow in automatically.
+- **What happens to my data if I stop paying?** Data belongs to you; export contacts and full chat history at any time.
+- **Will my account be banned?** There is no guarantee. WADesk provides warm-up, IP isolation, rate limiting and risk controls. Bans depend on WhatsApp policy, account behaviour and message content.
+- **Where is data stored?** Mainly locally in the desktop client; team plans add cloud backup.
 
 ## Notes on facts
 
@@ -101,5 +565,8 @@ Prices and plans are subject to the official pricing page: <https://wadesk.io/cn
 - [Pricing](https://wadesk.io/cn/pricing)
 - [Download](https://wadesk.io/cn/download)
 - [Free trial / sign up](https://wadesk.io/cn/register)
+- [About](https://wadesk.io/cn/aboutus)
+- [FAQ](https://wadesk.io/cn/faq)
+- [Security](https://wadesk.io/cn/security)
 - [Agent Skill source](https://github.com/wadesk-io/openclaw-wadesk-skill)
 - [Organization](https://github.com/wadesk-io)
