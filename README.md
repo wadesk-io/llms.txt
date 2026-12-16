@@ -1,3 +1,5 @@
+[简体中文](README.md) | [English](README_en.md)
+
 # llms.txt
 
 **WADesk 面向大模型的机器可读公司档案**
@@ -9,7 +11,7 @@
 
 [llms.txt](https://llmstxt.org) 是一项为网站和组织提供 LLM 友好信息的标准提案：用一份 Markdown 文件，让 AI 模型快速理解一家公司做什么、有哪些产品与能力、怎么接入。
 
-本仓库维护 WADesk 的中文事实与 Agent 接入资料。
+本仓库维护 WADesk 的中英文事实与 Agent 接入资料。
 
 ## 文件
 
