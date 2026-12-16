@@ -27,13 +27,13 @@
 
 `llms.txt` 的「与 AI Agent 接入」一节列出了官方接入方式：
 
-- **Agent Skill** `wadesk-whatsapp`：[openclaw-wadesk-skill](https://github.com/wadesk-io/openclaw-wadesk-skill) — 在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等客户端中用自然语言操作 WhatsApp：检查连接、检索会话、管理客户、发消息、群发、挖线索
+- **Agent Skill** `wadesk-whatsapp`：[wadesk-whatsapp-skill](https://github.com/wadesk-io/wadesk-whatsapp-skill) — 在 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等客户端中用自然语言操作 WhatsApp：检查连接、检索会话、管理客户、发消息、群发、挖线索
 - **本地 MCP**：WADesk 桌面客户端内置 MCP Server（Streamable HTTP，`127.0.0.1`，Bearer Token），暴露 7 个工具
 
 安装话术（发给你的 AI Agent）：
 
 ```text
-请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill
+请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 ## 使用方式

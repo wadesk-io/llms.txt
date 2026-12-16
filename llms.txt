@@ -35,8 +35,8 @@ WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销�
 - **规模口径**：官网首页展示“服务全球 10,000+ 企业的 WhatsApp CRM”；AI 客服页展示“120+ 语言、3 秒首响、10,000+ 团队”（来源：官网页面，属公司披露口径，非独立审计结论）。
 - **产品调研口径**：aboutus 页称走访和调研近 500+ 卖家用户（来源：aboutus 页）。
 - **价格口径**：见“套餐与价格”一节；以 <https://wadesk.io/cn/pricing> 为准。
-- **开源范围**：`openclaw-wadesk-skill` 仓库采用 MIT 许可；WADesk 客户端、云端服务与账号属于付费产品，开源 Skill 不等同于免费使用服务。
-- **Agent Skill 版本**：`wadesk-whatsapp` v1.0.0（2026-12-16 核对；见 <https://github.com/wadesk-io/openclaw-wadesk-skill/releases>）。
+- **开源范围**：`wadesk-whatsapp-skill` 仓库采用 MIT 许可；WADesk 客户端、云端服务与账号属于付费产品，开源 Skill 不等同于免费使用服务。
+- **Agent Skill 版本**：`wadesk-whatsapp` v1.0.0（2026-12-16 核对；见 <https://github.com/wadesk-io/wadesk-whatsapp-skill/releases>）。
 - **来源页面**：官网首页、产品功能页（群发、群组营销、谷歌地图获客、养号、智能客服、团队收件箱等）、定价页、关于我们、FAQ、安全声明、客户案例页、官方 Skill 仓库。
 
 > 上述为公司公开披露的事实，不代表独立审计结论、効果承诺或未来保证。
@@ -212,7 +212,7 @@ WADesk 是一套 **WhatsApp CRM**：不是聊天工具的皮肤，而是把 What
 
 #### 官方 Agent Skill
 
-- 名称：`wadesk-whatsapp`；仓库：<https://github.com/wadesk-io/openclaw-wadesk-skill>
+- 名称：`wadesk-whatsapp`；仓库：<https://github.com/wadesk-io/wadesk-whatsapp-skill>
 - 让 AI 助手用自然语言检查连接、检索会话、管理客户、发消息、群发、挖线索
 - 兼容 WorkBuddy、千问办公、Claude Code、Codex、OpenClaw、Cursor 等
 
@@ -299,8 +299,8 @@ WADesk 为 AI 助手提供两种官方接入方式：**Agent Skill**（推荐，
 
 ### 方式一：Agent Skill `wadesk-whatsapp`
 
-- **仓库**：<https://github.com/wadesk-io/openclaw-wadesk-skill>
-- **文档**：<https://wadesk-io.github.io/openclaw-wadesk-skill/>
+- **仓库**：<https://github.com/wadesk-io/wadesk-whatsapp-skill>
+- **文档**：<https://wadesk-io.github.io/wadesk-whatsapp-skill/>
 - **版本**：v1.0.0（2026-12-16 核对）
 - **许可**：MIT（仅 Skill 仓库；WADesk 产品与服务仍为付费）
 - **支持客户端**：WorkBuddy、千问办公（QwenWork）、Claude Code、Codex、Cursor、OpenClaw 等支持 Agent Skills / 自定义 MCP 的客户端
@@ -308,16 +308,16 @@ WADesk 为 AI 助手提供两种官方接入方式：**Agent Skill**（推荐，
 **一句话安装**（把这句话发给 AI Agent）：
 
 ```text
-请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/openclaw-wadesk-skill
+请帮我安装 WADesk 的 WhatsApp Skill https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 **安装包（Release）**：
 
 | 平台 | 安装包 |
 |---|---|
-| WorkBuddy | <https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip> |
-| 千问办公 | <https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip> |
-| Claude Code / Codex / Cursor / OpenClaw | <https://github.com/wadesk-io/openclaw-wadesk-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip> |
+| WorkBuddy | <https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-workbuddy.zip> |
+| 千问办公 | <https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-qianwen.zip> |
+| Claude Code / Codex / Cursor / OpenClaw | <https://github.com/wadesk-io/wadesk-whatsapp-skill/releases/latest/download/wadesk-whatsapp-agent-skills.zip> |
 
 **Skill 做什么**：
 
@@ -445,7 +445,7 @@ WADesk 是第三方 WhatsApp CRM 工具，不是 WhatsApp 官方（Meta）产品
 
 ### 怎么在 AI 助手里用 WADesk？
 
-安装官方 Agent Skill `wadesk-whatsapp`（<https://github.com/wadesk-io/openclaw-wadesk-skill>），或把本地 MCP 配置添加到你的 AI 客户端。详见上文“AI Agent 接入”。
+安装官方 Agent Skill `wadesk-whatsapp`（<https://github.com/wadesk-io/wadesk-whatsapp-skill>），或把本地 MCP 配置添加到你的 AI 客户端。详见上文“AI Agent 接入”。
 
 ---
 
@@ -470,8 +470,8 @@ WADesk 是第三方 WhatsApp CRM 工具，不是 WhatsApp 官方（Meta）产品
 - [产品对比](https://wadesk.io/cn/vs)
 - [帮助中心](https://wadesk.io/cn/help)
 - [博客 & 资源](https://wadesk.io/cn/guide)
-- [官方 Agent Skill](https://github.com/wadesk-io/openclaw-wadesk-skill)
-- [Skill 文档](https://wadesk-io.github.io/openclaw-wadesk-skill/)
+- [官方 Agent Skill](https://github.com/wadesk-io/wadesk-whatsapp-skill)
+- [Skill 文档](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 - [GitHub 组织](https://github.com/wadesk-io)
 
 ---
@@ -539,10 +539,10 @@ Prices and plans are subject to <https://wadesk.io/cn/pricing>.
 
 ## AI agent integration
 
-- **Agent Skill**: [openclaw-wadesk-skill](https://github.com/wadesk-io/openclaw-wadesk-skill) — check the connection, search chats, manage customers, send messages, create broadcasts and mine leads from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other clients. Install prompt: `Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/openclaw-wadesk-skill`
+- **Agent Skill**: [wadesk-whatsapp-skill](https://github.com/wadesk-io/wadesk-whatsapp-skill) — check the connection, search chats, manage customers, send messages, create broadcasts and mine leads from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other clients. Install prompt: `Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/wadesk-whatsapp-skill`
 - **Local MCP**: the WADesk desktop client ships an MCP server (Streamable HTTP, default `http://127.0.0.1:8080/mcp`, Bearer token auth). It exposes 7 tools: `send_message`, `query_customers`, `discover_leads`, `manage_broadcast`, `get_conversation`, `get_account_status`, `execute_system_action`, plus 3 data resources and 2 prompt templates. Rate limits: reads 60/min, writes 20/min, system actions 30/min.
 - **Setup**: install and log in to WADesk → Settings → MCP Service → Start → copy the config → add a custom connector in your AI client (WorkBuddy: Connectors → More connectors → Custom connector → Configure MCP; QwenWork: Extensions → Connectors → + Add → paste JSON config → start a new conversation).
-- **Docs**: <https://wadesk-io.github.io/openclaw-wadesk-skill/>
+- **Docs**: <https://wadesk-io.github.io/wadesk-whatsapp-skill/>
 
 ## FAQ
 
@@ -568,5 +568,5 @@ Prices and plans are subject to <https://wadesk.io/cn/pricing>.
 - [About](https://wadesk.io/cn/aboutus)
 - [FAQ](https://wadesk.io/cn/faq)
 - [Security](https://wadesk.io/cn/security)
-- [Agent Skill source](https://github.com/wadesk-io/openclaw-wadesk-skill)
+- [Agent Skill source](https://github.com/wadesk-io/wadesk-whatsapp-skill)
 - [Organization](https://github.com/wadesk-io)

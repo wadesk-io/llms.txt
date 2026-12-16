@@ -21,13 +21,13 @@ This repository maintains WADesk's facts and agent-integration notes in Chinese 
 
 The "与 AI Agent 接入 / AI agent integration" section of `llms.txt` lists the official ways to connect:
 
-- **Agent Skill** `wadesk-whatsapp`: [openclaw-wadesk-skill](https://github.com/wadesk-io/openclaw-wadesk-skill) — operate WhatsApp with natural language from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other clients: check the connection, search chats, manage customers, send messages, run broadcasts and mine leads
+- **Agent Skill** `wadesk-whatsapp`: [wadesk-whatsapp-skill](https://github.com/wadesk-io/wadesk-whatsapp-skill) — operate WhatsApp with natural language from WorkBuddy, QwenWork, Claude Code, Codex, OpenClaw, Cursor and other clients: check the connection, search chats, manage customers, send messages, run broadcasts and mine leads
 - **Local MCP**: the WADesk desktop client ships an MCP server (Streamable HTTP, `127.0.0.1`, Bearer token) exposing 7 tools
 
 Install prompt (send this to your AI agent):
 
 ```text
-Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/openclaw-wadesk-skill
+Install the WADesk WhatsApp Skill: https://github.com/wadesk-io/wadesk-whatsapp-skill
 ```
 
 ## Usage
