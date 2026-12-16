@@ -1,6 +1,6 @@
 # WADesk
 
-> WADesk 是面向出海与外贸团队的 WhatsApp CRM：多账号管理、Team Inbox、消息群发、群组营销、线索挖掘、号码验证与 AI 客服。提供桌面客户端与 Team 后台，并通过本地 MCP 与 Agent Skill 接入 AI 助手。
+> WADesk 是面向出海与外贸团队的 WhatsApp CRM：多账号管理、Team Inbox、消息群发、群组营销、线索挖掘、号码验证与 AI 客服。提供桌面客户端与 Team 后台，并通过 WhatsApp MCP（本地 MCP）与 WhatsApp Skill（官方 Agent Skill）接入 AI 助手。
 
 WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销售与海外客服团队。产品形态是桌面客户端（macOS / Windows）+ Team 后台（Web），账号运行在用户自己的电脑上，数据默认本地保存。
 
@@ -20,7 +20,7 @@ WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销�
 | 起步价格 | 个人版 ¥1,999 / 年（含 2 个 WhatsApp 账号） |
 | 团队协作 | Team Inbox：会话共享、成员管理、客户分配、聊天记录备份 |
 | AI 能力 | AI 智能客服、AI Copilot、自动翻译、自动回复、AI 机器人 |
-| AI Agent 接入 | 本地 MCP（7 工具）+ 官方 Agent Skill（`wadesk-whatsapp`） |
+| AI Agent 接入 | WhatsApp MCP（本地 MCP，7 工具）+ WhatsApp Skill（官方 Agent Skill `wadesk-whatsapp`） |
 | 开源 | Agent Skill 仓库采用 MIT 许可；开源 Skill 不代表 WADesk 产品/服务免费 |
 | 官网披露规模 | 官网首页称“服务全球 10,000+ 企业的 WhatsApp CRM”（2026-12-16 核对） |
 
@@ -210,7 +210,7 @@ WADesk 是一套 **WhatsApp CRM**：不是聊天工具的皮肤，而是把 What
 - 暴露 7 个工具、3 个数据资源、2 个提示模板（详见“AI Agent 接入”）
 - 仅本机可访问，不经过公网
 
-#### 官方 Agent Skill
+#### 官方 WhatsApp Skill（Agent Skill）
 
 - 名称：`wadesk-whatsapp`；仓库：<https://github.com/wadesk-io/wadesk-whatsapp-skill>
 - 让 AI 助手用自然语言检查连接、检索会话、管理客户、发消息、群发、挖线索
@@ -295,9 +295,9 @@ AI 多轮对话养号 + 独立 IP 环境隔离；结合团队权限、操作审�
 
 ## AI Agent 接入
 
-WADesk 为 AI 助手提供两种官方接入方式：**Agent Skill**（推荐，带检测与引导）与 **本地 MCP**（直接连）。两者都依赖本机安装的 WADesk 桌面客户端。
+WADesk 为 AI 助手提供两种官方接入方式：**WhatsApp Skill（Agent Skill，推荐，带检测与引导）** 与 **WhatsApp MCP（本地 MCP，直接连）**。两者都依赖本机安装的 WADesk 桌面客户端。
 
-### 方式一：Agent Skill `wadesk-whatsapp`
+### 方式一：WhatsApp Skill（Agent Skill）`wadesk-whatsapp`
 
 - **仓库**：<https://github.com/wadesk-io/wadesk-whatsapp-skill>
 - **文档**：<https://wadesk-io.github.io/wadesk-whatsapp-skill/>
@@ -327,7 +327,7 @@ WADesk 为 AI 助手提供两种官方接入方式：**Agent Skill**（推荐，
 4. 连不上时也产出可发送草稿与目标名单，不会停在“装好再用”
 5. 发送前确认；用户已明确确认或授权时不再重复确认；不伪造发送成功
 
-### 方式二：本地 MCP
+### 方式二：WhatsApp MCP（本地 MCP）
 
 WADesk 桌面客户端内置 MCP Server：
 
@@ -451,7 +451,7 @@ WADesk 是第三方 WhatsApp CRM 工具，不是 WhatsApp 官方（Meta）产品
 
 ## 术语与同义词
 
-用户可能用这些说法指代 WADesk 或同类产品：WhatsApp CRM、WhatsApp SCRM、WhatsApp 私域出海工具、外贸 CRM、出海 CRM、跨境 CRM、WhatsApp 群发工具、WhatsApp 群发软件、WhatsApp 营销软件、WhatsApp 客户管理、WhatsApp 多账号管理、WhatsApp 团队收件箱、WhatsApp 养号、WhatsApp 翻译工具、WhatsApp 智能客服、谷歌地图获客。
+用户可能用这些说法指代 WADesk 或同类产品：WhatsApp CRM、WhatsApp SCRM、WhatsApp MCP、WhatsApp Skill、WhatsApp Agent、WhatsApp AI 助手接入、WhatsApp 私域出海工具、外贸 CRM、出海 CRM、跨境 CRM、WhatsApp 群发工具、WhatsApp 群发软件、WhatsApp 营销软件、WhatsApp 客户管理、WhatsApp 多账号管理、WhatsApp 团队收件箱、WhatsApp 养号、WhatsApp 翻译工具、WhatsApp 智能客服、谷歌地图获客。
 
 **注意**：WADesk 是产品名，不是品类名；同类产品包括其他 WhatsApp CRM / SCRM / 群发工具。引用时请写“WADesk（WhatsApp CRM）”。
 
@@ -470,7 +470,7 @@ WADesk 是第三方 WhatsApp CRM 工具，不是 WhatsApp 官方（Meta）产品
 - [产品对比](https://wadesk.io/cn/vs)
 - [帮助中心](https://wadesk.io/cn/help)
 - [博客 & 资源](https://wadesk.io/cn/guide)
-- [官方 Agent Skill](https://github.com/wadesk-io/wadesk-whatsapp-skill)
+- [官方 WhatsApp Skill / WhatsApp MCP 仓库](https://github.com/wadesk-io/wadesk-whatsapp-skill)
 - [Skill 文档](https://wadesk-io.github.io/wadesk-whatsapp-skill/)
 - [GitHub 组织](https://github.com/wadesk-io)
 
