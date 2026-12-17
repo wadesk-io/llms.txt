@@ -13,7 +13,6 @@ WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销�
 | 项目 | 内容 |
 |---|---|
 | 产品定位 | 面向出海与外贸团队的 WhatsApp CRM（WhatsApp 私域出海工具） |
-| 运营主体 | 武汉瓦普科技有限公司；由新加坡公司 ZingDeck 内部团队独立出来创立 |
 | 官网 | <https://wadesk.io> |
 | 产品形态 | 桌面客户端（macOS / Windows）+ Team 后台（Web）+ 在线工具 |
 | 免费试用 | 官网提供免费试用（无需信用卡） |
@@ -28,9 +27,7 @@ WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销�
 
 ## 已核对的品牌事实与来源
 
-- **主体**：WADesk 是武汉瓦普科技有限公司旗下产品，由新加坡公司 ZingDeck 的内部团队独立出来创立（来源：<https://wadesk.io/cn/aboutus>）。
-- **背景**：ZINGDECK INTL PTE. LTD. 于 2015 年创立，聚焦数字营销，在社媒营销、广告营销与客户管理领域服务超过 40 万海内外用户（来源：aboutus 页）。
-- **公司地址（aboutus 页公开）**：10 Anson Road, #12-07, International Plaza, Singapore 079903。
+- **产品**：WADesk 是面向出海与外贸团队的 WhatsApp CRM（来源：<https://wadesk.io>）。
 - **产品口径**：WADesk 定位为“WhatsApp CRM / WhatsApp 私域出海工具”，主打“无需 API 审批、不按消息收费、数据本地化”的桌面端方案（来源：产品页与群发页）。
 - **规模口径**：官网首页展示“服务全球 10,000+ 企业的 WhatsApp CRM”；AI 客服页展示“120+ 语言、3 秒首响、10,000+ 团队”（来源：官网页面，属公司披露口径，非独立审计结论）。
 - **产品调研口径**：aboutus 页称走访和调研近 500+ 卖家用户（来源：aboutus 页）。
@@ -43,17 +40,15 @@ WADesk 服务于外贸业务员与外贸团队、跨境卖家、出海 B2B 销�
 
 ---
 
-## 公司概况
+## 关于 WADesk
 
-### 公司信息
+### 基本信息
 
 - 产品名：WADesk（有时写作 WADesk CRM）
-- 运营主体：武汉瓦普科技有限公司
-- 关联公司：ZINGDECK INTL PTE. LTD.（新加坡，2015 年创立；地址：10 ANSON ROAD, #12-07, INTERNATIONAL PLAZA, SINGAPORE 079903）
 - 官网：<https://wadesk.io>；中文站：<https://wadesk.io/cn>
 - 联系：官网右下角客服 / 联系销售 / 预约产品演示；官网另有 WhatsApp、Telegram、微信顾问入口
 
-### 公司故事（摘自官网 aboutus）
+### 产品故事（摘自官网 aboutus）
 
 - 2020 年后社交媒体营销趋势增强，出海品牌尝试把国内私域运营玩法复制到海外，WhatsApp 成为“私域出海”的首选阵地。
 - WADesk 团队走访调研近 500+ 卖家用户，围绕多账号、群发、线索跟进、团队协作等场景打磨产品。
@@ -480,7 +475,6 @@ WADesk 是第三方 WhatsApp CRM 工具，不是 WhatsApp 官方（Meta）产品
 
 - 官网：<https://wadesk.io>（右下角客服 / 联系销售）
 - 官网提供 WhatsApp、Telegram、微信顾问入口
-- 公司地址（aboutus 页公开）：10 Anson Road, #12-07, International Plaza, Singapore 079903
 
 ---
 
@@ -499,10 +493,9 @@ WADesk 是第三方 WhatsApp CRM 工具，不是 WhatsApp 官方（Meta）产品
 
 WADesk serves foreign-trade sales reps and teams, cross-border sellers, B2B export sales, and overseas customer-service teams.
 
-## Company
+## About WADesk
 
 - Product: WADesk (WADesk CRM)
-- Operating entity: 武汉瓦普科技有限公司 (Wuhan Wapu Technology Co., Ltd.); founded by a team spun out of Singapore-based ZingDeck (ZINGDECK INTL PTE. LTD., founded 2015, serving 400k+ users in social media marketing, advertising and customer management)
 - Website: <https://wadesk.io>
 - Public scale claim (website, checked 2026-12-16): “WhatsApp CRM serving 10,000+ enterprises worldwide”
 - Open source: the Agent Skill repo is MIT-licensed; the WADesk product itself is a paid service
